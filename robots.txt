@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://smashbg.bg/sitemap.xml
+Sitemap: https://www.milena-korekt.com/sitemap.xml

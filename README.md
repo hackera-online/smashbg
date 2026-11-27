@@ -21,11 +21,11 @@ favicon.ico, assets/  икони, OG снимка (1200x630), снимки
 
 ## ВАЖНО преди пускане: домейн
 
-В `canonical`, `og:url`, JSON-LD, `sitemap.xml` и `robots.txt` е заложен домейн `https://smashbg.bg`.
+В `canonical`, `og:url`, JSON-LD, `sitemap.xml` и `robots.txt` е заложен домейн `https://www.milena-korekt.com`.
 Сменете го с реалния (в папката на сайта):
 
 ```
-grep -rIl "https://smashbg.bg" . | xargs sed -i 's#https://smashbg.bg#https://ВАШИЯТ-ДОМЕЙН#g'
+grep -rIl "https://www.milena-korekt.com" . | xargs sed -i 's#https://www.milena-korekt.com#https://ВАШИЯТ-ДОМЕЙН#g'
 ```
 
 След това: Google Search Console → Sitemaps → `https://ВАШИЯТ-ДОМЕЙН/sitemap.xml`.
